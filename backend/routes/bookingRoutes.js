@@ -1,0 +1,10 @@
+const router = require("express").Router();
+const auth = require("../middleware/auth");
+const { validateBooking, validateId } = require("../middleware/validate");
+const c = require("../controllers/bookingController");
+router.use(auth);
+router.get("/", c.listBookings);
+router.post("/", validateBooking, c.createBooking);
+router.get("/:id", validateId, c.getBooking);
+router.patch("/:id/cancel", validateId, c.cancelBooking);
+module.exports = router;

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Bookings | RapidoGo</title><link rel="icon" href="assets/icons/logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head>
+<body class="" data-page="bookings" data-protected="1">
+<header class="navbar"><div class="container nav-inner"><a href="index.html" class="brand"><img src="assets/icons/logo.svg" alt="" width="36" height="36"><span>Rapido<b>Go</b></span></a>
+<button class="burger" id="burger" aria-label="Menu">&#9776;</button>
+<nav id="menu"><a href="index.html" class="">Home</a><a href="bike.html" class="">Bike</a><a href="auto.html" class="">Auto</a><a href="cab.html" class="">Cab</a><a href="parcel.html" class="">Parcel</a><a href="about.html" class="">About</a><a href="contact.html" class="">Contact</a><a href="profile.html" class="">Profile</a>
+<a href="dashboard.html" data-auth="in" class="">Dashboard</a>
+<a href="login.html" data-auth="out" class="btn btn-sm btn-ghost">Login</a><a href="signup.html" data-auth="out" class="btn btn-sm">Sign Up</a>
+<button data-logout data-auth="in" class="btn btn-sm btn-dark">Logout</button></nav></div></header>
+<main><section class="page-head"><div class="container"><h1>My Bookings</h1><p>Your saved rides and parcels.</p></div></section><section class="section"><div class="container"><div class="filters"><select id="fType"><option value="">All types</option><option>bike</option><option>auto</option><option>cab</option><option>parcel</option></select><select id="fStatus"><option value="">All statuses</option><option>pending</option><option>confirmed</option><option>completed</option><option>cancelled</option></select></div><div id="list" class="card table-wrap"><p class="muted">Loading...</p></div></div></section>
+<div id="modal" class="modal hidden"><div class="card modal-box"><button class="close" id="mClose" aria-label="Close">&times;</button><div id="mBody"></div></div></div></main>
+<footer class="footer"><div class="container foot-grid"><div><div class="brand light"><img src="assets/icons/logo.svg" alt="" width="32" height="32"><span>Rapido<b>Go</b></span></div><p>Bike taxis, autos, cabs and parcel deliveries. A demo project inspired by Rapido.</p></div>
+<div><h4>Services</h4><a href="bike.html">Bike</a><a href="auto.html">Auto</a><a href="cab.html">Cab</a><a href="parcel.html">Parcel</a></div>
+<div><h4>Account</h4><a href="login.html">Login</a><a href="signup.html">Sign Up</a><a href="profile.html">Profile</a><a href="bookings.html">My Bookings</a></div>
+<div><h4>Company</h4><a href="about.html">About</a><a href="contact.html">Contact</a><a href="dashboard.html">Dashboard</a></div></div>
+<div class="copy">&copy; 2026 RapidoGo. Independent demo project, not affiliated with Rapido.</div></footer><div id="toasts"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="js/config.js"></script><script src="js/supabase.js"></script><script src="js/common.js"></script><script src="js/booking.js"></script></body></html>

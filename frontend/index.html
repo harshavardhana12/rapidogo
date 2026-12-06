@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home | RapidoGo</title><link rel="icon" href="assets/icons/logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head>
+<body class="" data-page="index" >
+<header class="navbar"><div class="container nav-inner"><a href="index.html" class="brand"><img src="assets/icons/logo.svg" alt="" width="36" height="36"><span>Rapido<b>Go</b></span></a>
+<button class="burger" id="burger" aria-label="Menu">&#9776;</button>
+<nav id="menu"><a href="index.html" class="active">Home</a><a href="bike.html" class="">Bike</a><a href="auto.html" class="">Auto</a><a href="cab.html" class="">Cab</a><a href="parcel.html" class="">Parcel</a><a href="about.html" class="">About</a><a href="contact.html" class="">Contact</a><a href="profile.html" class="">Profile</a>
+<a href="dashboard.html" data-auth="in" class="">Dashboard</a>
+<a href="login.html" data-auth="out" class="btn btn-sm btn-ghost">Login</a><a href="signup.html" data-auth="out" class="btn btn-sm">Sign Up</a>
+<button data-logout data-auth="in" class="btn btn-sm btn-dark">Logout</button></nav></div></header>
+<main><section class="hero"><div class="container hero-grid"><div class="reveal"><span class="pill">Rides &amp; deliveries</span><h1>Move smarter with <span class="hl">RapidoGo</span></h1>
+<p>Book bike taxis, autos, cabs and parcel deliveries in minutes. Simple pricing, secure account and easy booking management.</p>
+<div class="btn-row"><a href="bike.html" class="btn">Book Bike</a><a href="parcel.html" class="btn btn-dark">Send Parcel</a></div>
+<div class="stats"><div><b>4</b><span>Services</span></div><div><b>Secure</b><span>Supabase Auth</span></div><div><b>Easy</b><span>Manage bookings</span></div></div></div>
+<div class="hero-img reveal"><img src="assets/images/hero.svg" alt="Bike taxi rider on a city road" width="800" height="600"></div></div></section>
+<section class="section"><div class="container"><h2 class="title">Choose your ride</h2><p class="sub">Pick a service and book in a few taps.</p><div class="grid4">
+<a class="card svc" href="bike.html"><div class="img"><img src="assets/images/bike.svg" alt="Bike Taxi" loading="lazy"></div><h3>Bike Taxi</h3><p>Fast and affordable solo rides through traffic.</p><span class="link">Book now &rarr;</span></a><a class="card svc" href="auto.html"><div class="img"><img src="assets/images/auto.svg" alt="Auto Rickshaw" loading="lazy"></div><h3>Auto Rickshaw</h3><p>Comfortable short-distance city travel.</p><span class="link">Book now &rarr;</span></a><a class="card svc" href="cab.html"><div class="img"><img src="assets/images/cab.svg" alt="Cab" loading="lazy"></div><h3>Cab</h3><p>Private cars for comfortable longer trips.</p><span class="link">Book now &rarr;</span></a><a class="card svc" href="parcel.html"><div class="img"><img src="assets/images/parcel.svg" alt="Parcel Delivery" loading="lazy"></div><h3>Parcel Delivery</h3><p>Send documents and packages across the city.</p><span class="link">Book now &rarr;</span></a></div></div></section>
+<section class="section alt"><div class="container"><h2 class="title">How it works</h2><div class="grid3">
+<div class="card step"><span>1</span><h3>Create an account</h3><p>Sign up securely with email and password.</p></div>
+<div class="card step"><span>2</span><h3>Enter trip details</h3><p>Add locations, date, time and see an estimated fare.</p></div>
+<div class="card step"><span>3</span><h3>Confirm &amp; manage</h3><p>Your booking is saved. View details or cancel from My Bookings.</p></div></div>
+<p class="note">Note: fares are estimates. This demo does not include live driver tracking, real-time dispatch or payment processing.</p></div></section></main>
+<footer class="footer"><div class="container foot-grid"><div><div class="brand light"><img src="assets/icons/logo.svg" alt="" width="32" height="32"><span>Rapido<b>Go</b></span></div><p>Bike taxis, autos, cabs and parcel deliveries. A demo project inspired by Rapido.</p></div>
+<div><h4>Services</h4><a href="bike.html">Bike</a><a href="auto.html">Auto</a><a href="cab.html">Cab</a><a href="parcel.html">Parcel</a></div>
+<div><h4>Account</h4><a href="login.html">Login</a><a href="signup.html">Sign Up</a><a href="profile.html">Profile</a><a href="bookings.html">My Bookings</a></div>
+<div><h4>Company</h4><a href="about.html">About</a><a href="contact.html">Contact</a><a href="dashboard.html">Dashboard</a></div></div>
+<div class="copy">&copy; 2026 RapidoGo. Independent demo project, not affiliated with Rapido.</div></footer><div id="toasts"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="js/config.js"></script><script src="js/supabase.js"></script><script src="js/common.js"></script></body></html>
